@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E5383B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-c54d.onrender.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Om--jadhav-0D1117?style=for-the-badge&logo=github)](https://github.com/Om-jadhav)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B11226?style=for-the-badge)](https://www.linkedin.com/in/om-jadhav-53b47131b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B11226?style=for-the-badge)](https://linkedin.com/in/om-jadhav-53b47131b/)
 
 </div>
 
@@ -14,12 +14,12 @@
 
 ## 🩸 01 // THE VIGILANTE
 
-I'm **Om Jadhav**, a final-year engineering student (class of 2027) and **Full Stack Developer Intern at Indux Technology**. I build resilient web systems and like finding weak spots before attackers do.
+I'm **Om Jadhav**, a backend-focused **Full Stack Developer** and final-year Computer Engineering student (class of 2027). I build secure web applications and aim for a long-term career in cybersecurity.
 
-- 🧱 **Full-Stack Craft:** end-to-end apps with clean APIs, auth flows and responsive UIs
-- 🛡️ **Security Mindset:** application and network defense, least-privilege access, threat awareness
-- 🤖 **Applied AI:** practical ML pipelines for telemetry and anomaly detection
-- 📓 **Field Notes:** shipping real projects and sharpening fundamentals every week
+- 🧱 **Full-Stack Craft:** REST APIs, JWT authentication and role-based access control with Node.js, Express and MongoDB
+- 🛡️ **Security Mindset:** OWASP Top 10 mitigation, with hands-on exposure to Nmap, Wireshark and Burp Suite
+- 🤖 **Applied ML:** network intrusion detection on real traffic datasets
+- 💼 **Experience:** Front-End Developer Intern at Indux Technology (Jun 2026 to Sep 2026), building MERN SaaS applications
 
 ---
 
@@ -29,11 +29,11 @@ I'm **Om Jadhav**, a final-year engineering student (class of 2027) and **Full S
 
 **Core Stack**
 
-<img src="https://skillicons.dev/icons?i=js,nodejs,express,react,mongodb,supabase,postgres,python,html,css" alt="Core stack" />
+<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,tailwind,bootstrap,nodejs,express,flask,fastapi,mongodb,mysql,supabase" alt="Core stack" />
 
 **Ops and Tooling**
 
-<img src="https://skillicons.dev/icons?i=linux,aws,git,github,vscode" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode,vercel" alt="Tools" />
 
 **Recon**
 
@@ -53,28 +53,28 @@ I'm **Om Jadhav**, a final-year engineering student (class of 2027) and **Full S
 <tr>
 <td width="50%" valign="top">
 
-### 📡 NEXUSSEC
-`Python` `ML` `React` `CIC-IDS2017`
+### 📡 [NEXUSSEC](https://github.com/om-jadhav/Network-Anamoly-Detection)
+`Python` `scikit-learn` `FastAPI` `React` `Tailwind`
 
-Machine-learning network anomaly detection trained on the CIC-IDS2017 dataset, with a React interface for traffic prediction.
+Network anomaly detection on CIC-IDS2017 with **99.92% attack recall** and a **0.24% false-positive rate** on 562K+ held-out flows, plus a React analytics dashboard.
 
 </td>
 <td width="50%" valign="top">
 
-### 📝 Digital Dynamics Review
-`Node.js` `Express` `MongoDB` `JWT` `EJS`
+### 📝 [Digital Dynamics Review](https://github.com/om-jadhav/Digital-Dynamics-Review)
+`Node.js` `Express` `MongoDB` `EJS` `Bootstrap`
 
-Full-stack MVC blog platform with cookie-based JWT authentication, blog post management, media uploads and server-side rendering.
+Secure publishing platform with JWT authentication, role-based access control, input validation and password hashing.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 Password Complexity Checker
-`Security` `Password Hygiene`
+### 🔐 [Password Strength Checker](https://github.com/om-jadhav/password-checker)
+`Python` `Argparse` `Breach API`
 
-A tool that rates password strength based on complexity and suggests how to make weak passwords stronger.
+CLI tool that scores passwords on length, entropy and character diversity, and checks them against known leaks.
 
 </td>
 <td width="50%" valign="top">

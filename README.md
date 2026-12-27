@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E5383B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-c54d.onrender.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Om--jadhav-0D1117?style=for-the-badge&logo=github)](https://github.com/Om-jadhav)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B11226?style=for-the-badge)](https://www.linkedin.com/in/om-jadhav-53b47131b/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-B11226?style=for-the-badge)](https://www.linkedin.com/in/om-jadhav-53b47131b/)
 
 </div>
 
@@ -61,10 +61,10 @@ Machine-learning network anomaly detection trained on the CIC-IDS2017 dataset, w
 </td>
 <td width="50%" valign="top">
 
-### 🚀 Digital Dynamics
-`In Progress`
+### 📝 Digital Dynamics Review
+`Node.js` `Express` `MongoDB` `JWT` `EJS`
 
-Project details coming soon.
+Full-stack MVC blog platform with cookie-based JWT authentication, blog post management, media uploads and server-side rendering.
 
 </td>
 </tr>
